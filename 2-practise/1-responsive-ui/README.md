@@ -1,0 +1,1 @@
+This ui is fully AI generated for learning purpose.

@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Blog · Fully Responsive</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo">
+        <a href="#"><span class="logo-icon">✦</span> blog.</a>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">Articles</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="#" class="btn-outline">Subscribe</a>
+        <a href="#" class="btn-primary">Get Started</a>
+      </div>
+      <div class="mobile-toggle">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====== HERO SECTION ====== -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Trending Now
+        </div>
+        <h1>Write, share & <br>connect with <span class="highlight">ideas</span></h1>
+        <p class="hero-desc">Explore thousands of articles, stories, and insights from creators around the world. Join the conversation today.</p>
+        <div class="hero-buttons">
+          <a href="#" class="btn-primary btn-large">Start Reading</a>
+          <a href="#" class="btn-outline btn-large">Learn More</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">50K+</span>
+            <span class="stat-label">Articles</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">12K</span>
+            <span class="stat-label">Authors</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">98%</span>
+            <span class="stat-label">Satisfaction</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-image-container">
+          <div class="image-placeholder main-image">📚</div>
+          <div class="floating-card card-1">
+            <span>🔥</span>
+            <div>
+              <strong>Trending</strong>
+              <small>Today's top picks</small>
+            </div>
+          </div>
+          <div class="floating-card card-2">
+            <span>⭐</span>
+            <div>
+              <strong>4.8</strong>
+              <small>Avg. rating</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CATEGORIES ====== -->
+  <section class="categories">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Browse Topics</span>
+          <h2>Explore by category</h2>
+        </div>
+        <a href="#" class="view-all">View All →</a>
+      </div>
+      <div class="categories-grid">
+        <a href="#" class="category-card" style="--cat-color: #6C63FF;">
+          <span class="category-icon">💡</span>
+          <h3>Technology</h3>
+          <p>124 articles</p>
+        </a>
+        <a href="#" class="category-card" style="--cat-color: #FF6B6B;">
+          <span class="category-icon">🎨</span>
+          <h3>Design</h3>
+          <p>89 articles</p>
+        </a>
+        <a href="#" class="category-card" style="--cat-color: #4ECDC4;">
+          <span class="category-icon">📈</span>
+          <h3>Business</h3>
+          <p>67 articles</p>
+        </a>
+        <a href="#" class="category-card" style="--cat-color: #FFE66D;">
+          <span class="category-icon">🧠</span>
+          <h3>Psychology</h3>
+          <p>45 articles</p>
+        </a>
+        <a href="#" class="category-card" style="--cat-color: #A8E6CF;">
+          <span class="category-icon">🌱</span>
+          <h3>Health</h3>
+          <p>53 articles</p>
+        </a>
+        <a href="#" class="category-card" style="--cat-color: #FF8A5C;">
+          <span class="category-icon">🚀</span>
+          <h3>Productivity</h3>
+          <p>78 articles</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FEATURED POSTS ====== -->
+  <section class="featured">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">Editor's Pick</span>
+          <h2>Featured articles</h2>
+        </div>
+        <a href="#" class="view-all">View All →</a>
+      </div>
+      <div class="featured-grid">
+        <article class="featured-card featured-main">
+          <div class="featured-image">
+            <div class="image-placeholder">🌊</div>
+            <span class="featured-badge">Featured</span>
+          </div>
+          <div class="featured-content">
+            <div class="post-meta">
+              <span class="post-category">Technology</span>
+              <span class="post-date">· 2 hours ago</span>
+            </div>
+            <h3><a href="#">The future of AI in everyday life: What's next?</a></h3>
+            <p class="post-excerpt">Discover how artificial intelligence is transforming industries and reshaping our daily routines in ways we never imagined.</p>
+            <div class="post-author">
+              <div class="author-avatar">👤</div>
+              <div>
+                <strong>Sarah Johnson</strong>
+                <span>Senior Editor</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="featured-side">
+          <article class="featured-card featured-small">
+            <div class="featured-content">
+              <div class="post-meta">
+                <span class="post-category">Design</span>
+                <span class="post-date">· 4 hours ago</span>
+              </div>
+              <h4><a href="#">10 design principles every developer should know</a></h4>
+              <div class="post-author mini">
+                <div class="author-avatar">👤</div>
+                <strong>Mike Chen</strong>
+              </div>
+            </div>
+          </article>
+          <article class="featured-card featured-small">
+            <div class="featured-content">
+              <div class="post-meta">
+                <span class="post-category">Business</span>
+                <span class="post-date">· 6 hours ago</span>
+              </div>
+              <h4><a href="#">How to build a brand that people actually love</a></h4>
+              <div class="post-author mini">
+                <div class="author-avatar">👤</div>
+                <strong>Emma Williams</strong>
+              </div>
+            </div>
+          </article>
+          <article class="featured-card featured-small">
+            <div class="featured-content">
+              <div class="post-meta">
+                <span class="post-category">Productivity</span>
+                <span class="post-date">· 1 day ago</span>
+              </div>
+              <h4><a href="#">The 5 AM routine that changed my life completely</a></h4>
+              <div class="post-author mini">
+                <div class="author-avatar">👤</div>
+                <strong>David Kim</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== LATEST POSTS ====== -->
+  <section class="latest">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">What's New</span>
+          <h2>Latest stories</h2>
+        </div>
+        <a href="#" class="view-all">View All →</a>
+      </div>
+      <div class="posts-grid">
+        <article class="post-card">
+          <div class="post-card-image">
+            <div class="image-placeholder">🎯</div>
+            <span class="read-time">5 min read</span>
+          </div>
+          <div class="post-card-content">
+            <span class="post-category">Technology</span>
+            <h3><a href="#">Mastering CSS Grid: A complete guide</a></h3>
+            <p class="post-excerpt">Learn everything you need to know about CSS Grid Layout with practical examples and real-world use cases.</p>
+            <div class="post-footer">
+              <div class="post-author mini">
+                <div class="author-avatar">👤</div>
+                <strong>Alex Rivera</strong>
+              </div>
+              <span class="post-date">2 days ago</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <div class="post-card-image">
+            <div class="image-placeholder">🎨</div>
+            <span class="read-time">8 min read</span>
+          </div>
+          <div class="post-card-content">
+            <span class="post-category">Design</span>
+            <h3><a href="#">Color theory for modern web designers</a></h3>
+            <p class="post-excerpt">Understanding color psychology and how to create harmonious palettes that convert visitors into customers.</p>
+            <div class="post-footer">
+              <div class="post-author mini">
+                <div class="author-avatar">👤</div>
+                <strong>Lisa Park</strong>
+              </div>
+              <span class="post-date">3 days ago</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <div class="post-card-image">
+            <div class="image-placeholder">📱</div>
+            <span class="read-time">6 min read</span>
+          </div>
+          <div class="post-card-content">
+            <span class="post-category">Mobile</span>
+            <h3><a href="#">Mobile-first design: Why it matters in 2026</a></h3>
+            <p class="post-excerpt">How to create seamless experiences across all devices with a mobile-first approach that drives engagement.</p>
+            <div class="post-footer">
+              <div class="post-author mini">
+                <div class="author-avatar">👤</div>
+                <strong>James Wilson</strong>
+              </div>
+              <span class="post-date">5 days ago</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <div class="post-card-image">
+            <div class="image-placeholder">⚡</div>
+            <span class="read-time">4 min read</span>
+          </div>
+          <div class="post-card-content">
+            <span class="post-category">Performance</span>
+            <h3><a href="#">Optimizing images for web performance</a></h3>
+            <p class="post-excerpt">Practical techniques to reduce image size without sacrificing quality and improve your Core Web Vitals scores.</p>
+            <div class="post-footer">
+              <div class="post-author mini">
+                <div class="author-avatar">👤</div>
+                <strong>Maria Garcia</strong>
+              </div>
+              <span class="post-date">1 week ago</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <div class="post-card-image">
+            <div class="image-placeholder">🧠</div>
+            <span class="read-time">7 min read</span>
+          </div>
+          <div class="post-card-content">
+            <span class="post-category">Psychology</span>
+            <h3><a href="#">The psychology of user experience</a></h3>
+            <p class="post-excerpt">Understanding cognitive biases and how they influence user behavior in digital products and interfaces.</p>
+            <div class="post-footer">
+              <div class="post-author mini">
+                <div class="author-avatar">👤</div>
+                <strong>Dr. Robert Lee</strong>
+              </div>
+              <span class="post-date">1 week ago</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <div class="post-card-image">
+            <div class="image-placeholder">🚀</div>
+            <span class="read-time">10 min read</span>
+          </div>
+          <div class="post-card-content">
+            <span class="post-category">Productivity</span>
+            <h3><a href="#">Building systems, not goals: A new approach</a></h3>
+            <p class="post-excerpt">How focusing on systems rather than goals can lead to sustainable growth and lasting success in any area.</p>
+            <div class="post-footer">
+              <div class="post-author mini">
+                <div class="author-avatar">👤</div>
+                <strong>Tom Anderson</strong>
+              </div>
+              <span class="post-date">2 weeks ago</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== NEWSLETTER ====== -->
+  <section class="newsletter">
+    <div class="container newsletter-wrapper">
+      <div class="newsletter-content">
+        <div class="newsletter-icon">✉️</div>
+        <h2>Never miss an update</h2>
+        <p>Join 12,000+ subscribers and get the latest articles delivered to your inbox every week.</p>
+        <form class="newsletter-form">
+          <div class="input-group">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit" class="btn-primary">Subscribe</button>
+          </div>
+          <p class="newsletter-note">No spam · Unsubscribe anytime · Free forever</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo"><span class="logo-icon">✦</span> blog.</div>
+          <p class="footer-desc">A community-driven platform for sharing ideas, stories, and insights that matter.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="GitHub">🐙</a>
+            <a href="#" aria-label="LinkedIn">🔗</a>
+            <a href="#" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <div>
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Articles</a></li>
+              <li><a href="#">Categories</a></li>
+              <li><a href="#">About</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Guides</a></li>
+              <li><a href="#">Community</a></li>
+              <li><a href="#">Support</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="#">Privacy</a></li>
+              <li><a href="#">Terms</a></li>
+              <li><a href="#">Cookies</a></li>
+              <li><a href="#">Licenses</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 blog. Crafted with ❤️ and modern CSS.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

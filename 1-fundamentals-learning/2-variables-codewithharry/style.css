@@ -1,0 +1,29 @@
+:root {
+    --color: rgb(4, 119, 111);
+    --seccolor: rgb(33, 97, 33);
+}
+
+
+
+.nav{
+    background-color: var(--color);
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+ul {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+ul li {
+    list-style: none;
+    color: var(--color, blue);
+    background-color: var(--seccolor);
+    
+}
+.container{
+    background-color: var(--seccolor);
+    padding: 20px;
+}

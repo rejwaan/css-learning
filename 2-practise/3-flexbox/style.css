@@ -1,0 +1,26 @@
+.container{
+    background-color: azure;
+    height: 233px;
+    gap: 80px;
+    display: flex;  /* 1 */
+    flex-direction: row;  /* 2 */
+    flex-wrap: wrap; /* 3 */
+    justify-content: center;  /* 4 */
+    align-items: center; /* 5 */
+    align-content: flex-start; /* 6 */
+
+}
+
+/* Item Properties */
+
+.item-1 {
+    background-color: rebeccapurple;
+    order: 2;
+    flex-grow: 1;
+    flex-shrink: 0;
+    flex-basis: 200px;
+}
+
+.item-2 {
+    align-self: center;
+}

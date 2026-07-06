@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আমার ব্লগ - CSS শেখা</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER (Fixed Navbar) ===== -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <span>📝</span> My<span>Blog</span>
+            </div>
+            <nav class="nav">
+                <a href="#">হোম</a>
+                <a href="#">ব্লগ</a>
+                <a href="#">সার্ভিস</a>
+                <a href="#">যোগাযোগ</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+        <div class="container">
+            <h1>স্বাগতম আমার ব্লগে</h1>
+            <p>CSS শেখার যাত্রায় আমি যা শিখেছি, তাই শেয়ার করছি</p>
+            <a href="#" class="btn btn-primary">আরও পড়ুন</a>
+            <a href="#" class="btn btn-outline">যোগাযোগ করুন</a>
+        </div>
+    </section>
+
+    <!-- ===== BLOG POSTS (Flexbox + Grid) ===== -->
+    <section class="blog-section">
+        <div class="container">
+            <h2 class="section-title">📚 সাম্প্রতিক পোস্ট</h2>
+            
+            <div class="blog-grid">
+                <!-- পোস্ট ১ -->
+                <article class="blog-card card-primary">
+                    <div class="card-image">📱</div>
+                    <div class="card-body">
+                        <h3 class="card-title">CSS Box Model শিখি</h3>
+                        <p class="card-text">Box Model হচ্ছে CSS এর মৌলিক কনসেপ্ট। Padding, Border, Margin নিয়ে বিস্তারিত...</p>
+                        <a href="#" class="btn btn-small">পড়ুন →</a>
+                    </div>
+                </article>
+
+                <!-- পোস্ট ২ -->
+                <article class="blog-card">
+                    <div class="card-image">🎨</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Flexbox দিয়ে লেআউট</h3>
+                        <p class="card-text">Flexbox ব্যবহার করে কীভাবে সহজে রেস্পন্সিভ লেআউট বানানো যায়...</p>
+                        <a href="#" class="btn btn-small">পড়ুন →</a>
+                    </div>
+                </article>
+
+                <!-- পোস্ট ৩ -->
+                <article class="blog-card card-danger">
+                    <div class="card-image">📐</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Grid vs Flexbox</h3>
+                        <p class="card-text">কখন Grid ব্যবহার করবেন আর কখন Flexbox? পার্থক্য ও ব্যবহারের নিয়ম...</p>
+                        <a href="#" class="btn btn-small">পড়ুন →</a>
+                    </div>
+                </article>
+
+                <!-- পোস্ট ৪ -->
+                <article class="blog-card">
+                    <div class="card-image">🎯</div>
+                    <div class="card-body">
+                        <h3 class="card-title">Pseudo Classes</h3>
+                        <p class="card-text">:hover, :focus, :active, :first-child, :last-child ব্যবহারের নিয়ম...</p>
+                        <a href="#" class="btn btn-small">পড়ুন →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NEWSLETTER SECTION (Form with Focus) ===== -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-box">
+                <h2>📧 নিউজলেটার সাবস্ক্রাইব করুন</h2>
+                <p>আমার নতুন পোস্টের আপডেট পেতে ইমেইল দিন</p>
+                
+                <form class="newsletter-form">
+                    <input type="email" class="newsletter-input" placeholder="আপনার ইমেইল ঠিকানা" required>
+                    <button type="submit" class="btn btn-primary">সাবস্ক্রাইব</button>
+                </form>
+                
+                <small>⚠️ স্প্যাম নয়, শুধু শিক্ষামূলক কন্টেন্ট</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>📝 MyBlog</h4>
+                    <p>CSS শেখার যাত্রায় আমার সাথে থাকুন</p>
+                </div>
+                <div class="footer-section">
+                    <h4>লিংক</h4>
+                    <ul>
+                        <li><a href="#">হোম</a></li>
+                        <li><a href="#">ব্লগ</a></li>
+                        <li><a href="#">সার্ভিস</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>সোশ্যাল</h4>
+                    <ul>
+                        <li><a href="#">ফেসবুক</a></li>
+                        <li><a href="#">টুইটার</a></li>
+                        <li><a href="#">লিংকডইন</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© ২০২৬ MyBlog — সব অধিকার সংরক্ষিত</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

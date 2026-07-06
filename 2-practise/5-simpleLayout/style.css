@@ -1,0 +1,541 @@
+/* ========================================
+   CSS VARIABLES (Global Scope)
+   ======================================== */
+:root {
+    /* Colors */
+    --primary: #3498db;
+    --primary-dark: #2980b9;
+    --secondary: #2ecc71;
+    --danger: #e74c3c;
+    --warning: #f39c12;
+    --dark: #2c3e50;
+    --light: #ecf0f1;
+    --white: #ffffff;
+    --gray: #7f8c8d;
+    --text: #2c3e50;
+
+    /* Typography */
+    --font-base: 16px;
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    /* Spacing */
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 40px;
+    --spacing-xxl: 60px;
+
+    /* Border */
+    --radius: 8px;
+
+    /* Shadow */
+    --shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+    /* Transition */
+    --transition: 0.3s ease;
+
+    /* Layout */
+    --header-height: 70px;
+    --container-width: 1100px;
+}
+
+/* ========================================
+   RESET & BASE (Universal Selector + Box Sizing)
+   ======================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    font-size: var(--font-base);
+    color: var(--text);
+    background: #f5f6fa;
+    line-height: 1.6;
+    padding-top: var(--header-height);
+}
+
+/* ========================================
+   CONTAINER
+   ======================================== */
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+/* ========================================
+   HEADER (Fixed + Flexbox)
+   ======================================== */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: var(--header-height);
+    background: var(--dark);
+    color: var(--white);
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.nav {
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+.nav a {
+    color: var(--white);
+    text-decoration: none;
+    padding: var(--spacing-sm) var(--spacing-md);
+    border-radius: var(--radius);
+    transition: all var(--transition);
+}
+
+/* Pseudo Class: :hover */
+.nav a:hover {
+    background: var(--primary);
+    transform: translateY(-2px);
+}
+
+/* Pseudo Class: :active */
+.nav a:active {
+    transform: scale(0.95);
+}
+
+/* Pseudo Class: :first-child & :last-child */
+.nav a:first-child {
+    background: var(--primary);
+}
+.nav a:last-child {
+    border: 1px solid var(--primary);
+}
+.nav a:first-child:hover {
+    background: var(--primary-dark);
+}
+.nav a:last-child:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+}
+
+/* ========================================
+   HERO SECTION (Flexbox)
+   ======================================== */
+.hero {
+    background: linear-gradient(135deg, var(--primary), var(--dark));
+    color: var(--white);
+    padding: var(--spacing-xxl) 0;
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: var(--spacing-md);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    margin-bottom: var(--spacing-lg);
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ========================================
+   BUTTONS (Pseudo Classes)
+   ======================================== */
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border: none;
+    border-radius: var(--radius);
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all var(--transition);
+}
+
+.btn-primary {
+    background: var(--white);
+    color: var(--primary);
+}
+
+/* Pseudo Class: :hover */
+.btn-primary:hover {
+    background: var(--primary);
+    color: var(--white);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+/* Pseudo Class: :active */
+.btn-primary:active {
+    transform: scale(0.95);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--white);
+    border: 2px solid var(--white);
+    margin-left: var(--spacing-sm);
+}
+
+.btn-outline:hover {
+    background: var(--white);
+    color: var(--dark);
+    transform: translateY(-3px);
+}
+
+.btn-small {
+    padding: 6px 16px;
+    font-size: 0.85rem;
+    background: var(--primary);
+    color: var(--white);
+}
+
+.btn-small:hover {
+    background: var(--primary-dark);
+    transform: translateX(4px);
+}
+
+/* ========================================
+   BLOG SECTION (Grid)
+   ======================================== */
+.blog-section {
+    padding: var(--spacing-xl) 0;
+}
+
+.section-title {
+    font-size: 2rem;
+    color: var(--dark);
+    margin-bottom: var(--spacing-lg);
+    text-align: center;
+}
+
+/* Blog Grid — CSS Grid */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+/* Blog Card — Box Model */
+.blog-card {
+    --card-bg: var(--white);
+    --card-shadow: var(--shadow);
+    --card-radius: var(--radius);
+
+    background: var(--card-bg);
+    border-radius: var(--card-radius);
+    box-shadow: var(--card-shadow);
+    overflow: hidden;
+    transition: all var(--transition);
+}
+
+/* Pseudo Class: :hover */
+.blog-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+}
+
+/* Pseudo Class: :active */
+.blog-card:active {
+    transform: scale(0.98);
+}
+
+/* Pseudo Class: :first-child & :last-child */
+.blog-card:first-child {
+    border-top: 4px solid var(--primary);
+}
+.blog-card:last-child {
+    border-bottom: 4px solid var(--secondary);
+}
+
+/* Card Variants (CSS Variables override) */
+.card-primary {
+    --card-bg: var(--primary);
+}
+.card-primary .card-title,
+.card-primary .card-text {
+    color: var(--white);
+}
+.card-primary .btn-small {
+    background: var(--white);
+    color: var(--primary);
+}
+.card-primary .btn-small:hover {
+    background: var(--dark);
+    color: var(--white);
+}
+
+.card-danger {
+    --card-bg: var(--danger);
+}
+.card-danger .card-title,
+.card-danger .card-text {
+    color: var(--white);
+}
+.card-danger .btn-small {
+    background: var(--white);
+    color: var(--danger);
+}
+.card-danger .btn-small:hover {
+    background: var(--dark);
+    color: var(--white);
+}
+
+/* Card Inner Elements */
+.card-image {
+    font-size: 3rem;
+    text-align: center;
+    padding: var(--spacing-lg) 0 var(--spacing-sm);
+}
+
+.card-body {
+    padding: var(--spacing-md) var(--spacing-lg) var(--spacing-lg);
+}
+
+.card-title {
+    font-size: 1.2rem;
+    margin-bottom: var(--spacing-sm);
+    color: var(--dark);
+}
+
+.card-text {
+    font-size: 0.9rem;
+    color: var(--gray);
+    margin-bottom: var(--spacing-md);
+}
+
+/* ========================================
+   NEWSLETTER SECTION (Flexbox + Focus)
+   ======================================== */
+.newsletter {
+    padding: var(--spacing-xl) 0;
+    background: var(--light);
+}
+
+.newsletter-box {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    background: var(--white);
+    padding: var(--spacing-xl);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.newsletter-box h2 {
+    color: var(--dark);
+    margin-bottom: var(--spacing-sm);
+}
+
+.newsletter-box p {
+    color: var(--gray);
+    margin-bottom: var(--spacing-lg);
+}
+
+.newsletter-box small {
+    display: block;
+    margin-top: var(--spacing-md);
+    color: var(--gray);
+    font-size: 0.8rem;
+}
+
+.newsletter-form {
+    display: flex;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.newsletter-input {
+    flex: 1;
+    min-width: 200px;
+    padding: 12px 16px;
+    border: 2px solid #ddd;
+    border-radius: var(--radius);
+    font-size: 1rem;
+    outline: none;
+    transition: all var(--transition);
+}
+
+/* Pseudo Class: :focus */
+.newsletter-input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(52, 152, 219, 0.15);
+}
+
+/* Pseudo Class: :valid / :invalid */
+.newsletter-input:valid {
+    border-color: var(--secondary);
+}
+.newsletter-input:invalid:not(:placeholder-shown) {
+    border-color: var(--danger);
+}
+
+/* ========================================
+   FOOTER (Flexbox)
+   ======================================== */
+.footer {
+    background: var(--dark);
+    color: var(--white);
+    padding: var(--spacing-xl) 0 var(--spacing-md);
+    margin-top: var(--spacing-xl);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--spacing-lg);
+    padding-bottom: var(--spacing-lg);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.footer-section h4 {
+    margin-bottom: var(--spacing-sm);
+    color: var(--primary);
+}
+
+.footer-section p {
+    opacity: 0.8;
+    font-size: 0.9rem;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: var(--spacing-sm);
+}
+
+.footer-section ul li a {
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    transition: all var(--transition);
+}
+
+/* Pseudo Class: :hover */
+.footer-section ul li a:hover {
+    color: var(--primary);
+    padding-left: var(--spacing-sm);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: var(--spacing-md);
+    opacity: 0.6;
+    font-size: 0.85rem;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN (Media Queries)
+   ======================================== */
+
+/* Tablet: ≥ 768px — এখানে কিছু পরিবর্তন নেই (default টাই ঠিক আছে) */
+
+/* Mobile: ≤ 768px */
+@media (max-width: 768px) {
+    :root {
+        --header-height: 60px;
+        --font-base: 14px;
+    }
+
+    .header-container {
+        flex-direction: column;
+        padding: var(--spacing-sm) 0;
+    }
+
+    .nav {
+        gap: var(--spacing-sm);
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav a {
+        padding: 4px 12px;
+        font-size: 0.85rem;
+    }
+
+    .hero {
+        padding: var(--spacing-xl) 0;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .newsletter-input {
+        width: 100%;
+        min-width: unset;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .btn-outline {
+        margin-left: 0;
+        margin-top: var(--spacing-sm);
+    }
+}
+
+/* Small Mobile: ≤ 480px */
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    .blog-card {
+        margin: 0 var(--spacing-sm);
+    }
+
+    .newsletter-box {
+        padding: var(--spacing-lg);
+        margin: 0 var(--spacing-sm);
+    }
+}

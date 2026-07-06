@@ -1,0 +1,26 @@
+.container {
+    background-color: azure;
+    display: grid;
+    /* grid-template-columns: 100px 200px 100px;
+    grid-template-columns: 1fr 2fr 1fr; */
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 100px 200px;
+    gap: 20px;
+
+    /* justify-items: start; */
+    /* align-items: center;
+    justify-content: end; */
+}
+
+.item-1 {
+    background-color: red;
+}
+.item-2 {
+    background-color: blue;
+}
+.item-3 {
+    background-color: green;
+}
+.item-4 {
+    background-color: yellow;
+}
